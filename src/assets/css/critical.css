@@ -1,0 +1,1566 @@
+/* STYLES FOR ABOVE THE FOLD */
+/*-- -------------------------- -->
+<---           Hero             -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+  #hero-1203 {
+      /* 150px - 350px */
+      padding: clamp(9rem, 25.95vw, 21.875rem) 1rem;
+      padding-bottom: 0;
+      position: relative;
+      z-index: 1;
+      /* prevents overflow from the arrow graphic */
+      overflow: hidden;
+  }
+  #hero-1203 .cs-container {
+      width: 100%;
+      max-width: 80rem;
+      margin: auto;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      /* 48px - 64px */
+      gap: clamp(3rem, 7vw, 4rem);
+  }
+  #hero-1203 .cs-content {
+      /* set text align to left if content needs to be left aligned */
+      text-align: center;
+      width: 100%;
+      max-width: 39.375rem;
+      display: flex;
+      flex-direction: column;
+      /* centers content horizontally, set to flex-start to left align */
+      align-items: center;
+  }
+  #hero-1203 .cs-topper {
+      font-size: var(--topperFontSize);
+      line-height: 1.2em;
+      text-transform: uppercase;
+      text-align: center;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+      display: block;
+  }
+  #hero-1203 .cs-title {
+      /* 39px - 61px */
+      font-size: clamp(2.4375rem, 6.4vw, 3.8125rem);
+      font-weight: 900;
+      line-height: 1.2em;
+      width: 100%;
+      max-width: 17ch;
+      margin: 0 0 1rem;
+      color: var(--headerColor);
+      position: relative;
+  }
+  #hero-1203 .cs-text {
+      font-size: 1.25rem;
+      line-height: 1.5em;
+      width: 100%;
+      max-width: 43.75rem;
+      /* 28px - 40px */
+      margin: 0 0 clamp(1.75rem, 4vw, 2.5rem);
+      color: var(--bodyTextColor);
+  }
+  #hero-1203 .cs-button-solid {
+      font-size: 1rem;
+      text-align: center;
+      /* 46px - 56px */
+      line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+      width: 11.25rem;
+      text-decoration: none;
+      font-weight: 700;
+      /* clips corners of the before element */
+      overflow: hidden;
+      margin: 0;
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 0;
+      background-color: var(--primary);
+      display: inline-block;
+      position: relative;
+      z-index: 1;
+      transition: color 0.3s ease;
+  }
+  #hero-1203 .cs-button-solid:before {
+      content: "";
+      position: absolute;
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: #ffffff;
+      opacity: 1;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      transition: width 0.3s;
+  }
+  #hero-1203 .cs-button-solid:hover {
+      color: #fff;
+      color: var(--primary)
+  }
+  #hero-1203 .cs-button-solid:hover:before {
+      width: 100%;
+  }
+  #hero-1203 .cs-picture {
+      width: 100%;
+      /* changes to 866px at desktop */
+      max-width: 34.0625rem;
+      height: auto;
+      top: auto;
+      right: 15%;
+      display: flex;
+      align-items: flex-end;
+      position: relative;
+  }
+  #hero-1203 .cs-picture img {
+      width: 100%;
+      height: auto;
+  }
+  #hero-1203 .cs-floater {
+      /* changes to 1465px at desktop */
+      width: 300%;
+      height: auto;
+      left: -47%;
+      opacity: .1;
+      position: absolute;
+      top: 45%;
+      z-index: -1;
+  }
+  html {
+  scroll-behavior: smooth;
+  }
+}
+/* Desktop - 1024px */
+@media only screen and (min-width: 64rem) {
+  #hero-1203:before {
+      height: 16.125rem;
+  }
+  #hero-1203 .cs-picture {
+      width: 100%;
+      left: 0%;
+      max-width: 54.125rem;
+  }
+  #hero-1203 .cs-floater {
+    top: 15rem;
+    width: 105%;
+    left: 0%;
+    position: fill;
+  }
+  #hero-1203 .cs-picture img {
+    bottom: -10%;
+    left: 0%;
+    width: 50%;
+    height: 90%;
+    position: absolute;
+    object-fit: contain;
+  }
+}
+/* Large Desktop - 1300px */
+@media only screen and (min-width: 81.25rem) {
+  #hero-1203 {
+      padding-bottom: 12.5rem;
+  }
+  #hero-1203:before {
+      height: 100%;
+      width: 40vw;
+      margin-left: 20.8125rem;
+      left: 50%;
+  }
+  #hero-1203 .cs-container {
+      flex-direction: row;
+      justify-content: flex-start;
+      /* remove the positioning so the cs-picture is now absolutely positioned to the next parent with a declared position - the #hero section container. Now we can position it off the bottom edge of the parent container */
+      position: initial;
+  }
+  #hero-1203 .cs-content {
+      text-align: left;
+      align-items: flex-start;
+  }
+  #hero-1203 .cs-picture {
+      width: 100%;
+      height: 100%;
+      margin-left: 0.625rem;
+      position: absolute;
+      left: 0%;
+      bottom: 0;
+      top: 0;
+  }
+  #hero-1203 .cs-picture img {
+      bottom: -10%;
+      left: 75%;
+      width: 90%;
+      height: 90%;
+      position: absolute;
+      object-fit: contain;
+  }
+  #hero-1203 .cs-floater {
+    top: 15rem;
+    width: 105%;
+    left: 0%;
+    position: fill;
+
+  }
+  
+}
+/* Extra Large Desktop - 1300px */
+@media only screen and (min-width: 120rem) {
+    #hero-1203 {
+        padding-bottom: 12.5rem;
+    }
+    #hero-1203:before {
+        height: 100%;
+        width: 40vw;
+        margin-left: 20.8125rem;
+        left: 50%;
+    }
+    #hero-1203 .cs-container {
+        flex-direction: row;
+        justify-content: flex-start;
+        /* remove the positioning so the cs-picture is now absolutely positioned to the next parent with a declared position - the #hero section container. Now we can position it off the bottom edge of the parent container */
+        position: initial;
+    }
+    #hero-1203 .cs-content {
+        text-align: left;
+        align-items: flex-start;
+    }
+    #hero-1203 .cs-picture {
+        width: 100%;
+        height: 100%;
+        margin-left: 0.625rem;
+        position: absolute;
+        left: 0%;
+        bottom: 0;
+        top: 0;
+    }
+    #hero-1203 .cs-picture img {
+        bottom: -10%;
+        left: 105%;
+        width: 90%;
+        height: 90%;
+        position: absolute;
+        object-fit: contain;
+    }
+    #hero-1203 .cs-floater {
+        top: 15rem;
+        width: 105%;
+        left: 0%;
+        position: fill;
+  
+    }
+    
+  }
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+  body.dark-mode #hero-1203:before {
+      background-color: rgba(0, 0, 0, 0.6);
+  }
+  body.dark-mode #hero-1203 .cs-topper {
+      color: var(--primaryLight);
+  }
+  body.dark-mode #hero-1203 .cs-title {
+      color: var(--bodyTextColorWhite);
+  }
+  body.dark-mode #hero-1203 .cs-text {
+      color: var(--bodyTextColorWhite);
+      opacity: 0.9;
+  }
+  body.dark-mode #hero-1203 .cs-button-solid {
+    background-color: var(--secondaryLight);
+  }
+  body.dark-mode #hero-1203 .cs-floater {
+    opacity: 0.2;
+    filter: grayscale(1) brightness(1000%);
+  }
+  body.dark-mode #hero-1203 .cs-picture {
+    filter: grayscale(1) brightness(1000%);
+  }
+}                       
+
+/*-- -------------------------- -->
+<---        Why Choose          -->
+<--- -------------------------- -*/
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+    #services-296 {
+        padding: var(--sectionPadding);
+    }
+    #services-296 .cs-container {
+        width: 100%;
+        /* changes to 1440px on desktop */
+        max-width: 43.75rem;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* 48px - 64px */
+        gap: clamp(3rem, 6vw, 4rem);
+    }
+    #services-296 .cs-content {
+        /* set text align to left if content needs to be left aligned */
+        text-align: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        /* centers content horizontally, set to flex-start to left align */
+        align-items: center;
+    }
+
+    #services-296 .cs-title {
+        max-width: 30ch;
+    }
+    #services-296 .cs-card-group {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* 16px - 20px */
+        gap: clamp(1rem, 1.5vw, 1.25rem);
+    }
+    #services-296 .cs-item {
+        list-style: none;
+        text-align: left;
+        width: 100%;
+        margin: 0;
+        padding: 2rem;
+        background-color: #f7f7f7;
+        border-radius: 1rem;
+        /* clips image corners */
+        overflow: hidden;
+        /* prevents padding from adding to height and width */
+        box-sizing: border-box;
+        position: relative;
+        z-index: 1;
+        transition: background-color 0.3s;
+    }
+    #services-296 .cs-item:hover {
+        cursor: pointer;
+    }
+    #services-296 .cs-item:hover .cs-image {
+        opacity: 1;
+    }
+    #services-296 .cs-item:hover .cs-image img {
+        transform: scale(1.1);
+        opacity: .4;
+    }
+    #services-296 .cs-item:hover .cs-icon {
+        /* turns it white */
+        filter: grayscale(1) brightness(1000%);
+    }
+    #services-296 .cs-item:hover .cs-h3,
+    #services-296 .cs-item:hover .cs-item-text {
+        color: #fff;
+    }
+    #services-296 .cs-image {
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: block;
+        z-index: -1;
+        background-color: var(--primary);
+        transition: opacity 0.3s;
+    }
+    #services-296 .cs-image img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        opacity: .5;
+        object-fit: cover;
+        transition: transform 0.6s;
+    }
+    #services-296 .cs-link {
+        text-decoration: none;
+    }
+    #services-296 .cs-icon {
+        width: auto;
+        height: 4rem;
+        margin-bottom: 1.5rem;
+        display: block;
+    }
+    #services-296 .cs-icon path {
+        transition: fill 0.3s;
+    }
+    #services-296 .cs-h3 {
+        /* 20px - 25px */
+        font-size: clamp(1.25rem, 2vw, 1.5625rem);
+        line-height: 1.2em;
+        margin: 0;
+        margin-bottom: 1rem;
+        color: var(--headerColor);
+        transition: color 0.3s;
+        font-weight: bold;
+    }
+    #services-296 .cs-item-text {
+        font-size: 1rem;
+        line-height: 1.5em;
+        margin: 0;
+        color: var(--bodyTextColor);
+        transition: color 0.3s;
+    }
+}
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+    #services-296 .cs-card-group {
+        justify-content: space-between;
+        /* makes sure every box "stretches" to be the same height as the tallest box */
+        align-items: stretch;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    #services-296 .cs-item {
+        width: 48.6%;
+    }
+}
+/* Desktop - 1300px */
+@media only screen and (min-width: 81.25rem) {
+    #services-296 .cs-container {
+        max-width: 90rem;
+    }
+    #services-296 .cs-card-group {
+        justify-content: center;
+    }
+    #services-296 .cs-item {
+        /* we do this so it's stackable. You can add new any number of reviews you want and they will stack and center in the middle. We dont use grid because if you have an odd number of reviews, they don't stay centered.  They align with their grid lines. If you want 4 reviews in a row, lower the width under 22.5vw or 23% to get the desired sizes fit 4 in a row and then stack when you add more */
+        width: clamp(23.84%, 22.5vw, 23.95%);
+    }
+}
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+    body.dark-mode #services-296 .cs-topper {
+        color: var(--primaryLight);
+    }
+    body.dark-mode #services-296 .cs-title,
+    body.dark-mode #services-296 .cs-text,
+    body.dark-mode #services-296 .cs-h3,
+    body.dark-mode #services-296 .cs-item-text {
+        color: var(--bodyTextColorWhite);
+    }
+    body.dark-mode #services-296 .cs-item {
+        background-color: var(--secondary);
+    }
+    body.dark-mode #services-296 .cs-item:hover {
+        background-color: var(--primary);
+    }
+    body.dark-mode #services-296 .cs-icon {
+        /* turns it white */
+        filter: grayscale(1) brightness(1000%);
+    }
+}                            
+
+/*-- -------------------------- -->
+<!--       Why Choose Us        -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+    #why-choose-1876 {
+      padding: var(--sectionPadding);
+      /* 128px - 192px */
+      padding-bottom: clamp(8rem, 14vw, 12rem);
+      overflow-x: clip;
+      position: relative;
+    }
+    #why-choose-1876 .cs-container {
+      width: 100%;
+      /* changes to 1280px at tablet */
+      max-width: 36.5rem;
+      margin: auto;
+      display: flex;
+      flex-direction: column-reverse;
+      align-items: center;
+      /* 48px - 64px */
+      gap: clamp(3rem, 6vw, 4rem);
+    }
+    #why-choose-1876 .cs-content {
+      /* set text align to left if content needs to be left aligned */
+      text-align: left;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      /* centers content horizontally, set to flex-start to left align */
+      align-items: flex-start;
+    }
+    #why-choose-1876 .cs-text {
+      /* 12px - 24px */
+      margin-bottom: clamp(0.75rem, 4vw, 1.5rem);
+    }
+    #why-choose-1876 .cs-ul {
+      max-width: 39.375rem;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-auto-flow: row;
+      /* 4px - 12px */
+      gap: clamp(0.25rem, 2vw, 0.75rem);
+    }
+    #why-choose-1876 .cs-li {
+      font-size: var(--bodyFontSize);
+      line-height: 1.5em;
+      list-style: none;
+      width: 100%;
+      color: var(--bodyTextColor);
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    #why-choose-1876 .cs-check-icon {
+      width: 1.5rem;
+      height: auto;
+      /* adds extra space between the icon and top of parent so it's more centered */
+      margin-top: 1px;
+      display: block;
+    }
+    #why-choose-1876 .cs-button-solid {
+      font-size: 1rem;
+      font-weight: 700;
+      /* 46px - 56px */
+      line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+      text-align: center;
+      text-decoration: none;
+      min-width: 9.375rem;
+      margin: 2rem 0 0;
+      /* prevents padding from adding to the width */
+      box-sizing: border-box;
+      padding: 0 1.5rem;
+      background-color: var(--primary);
+      color: #fff;
+      border-radius: 8px;
+      display: inline-block;
+      position: relative;
+      z-index: 1;
+    }
+    #why-choose-1876 .cs-button-solid:before {
+      content: "";
+      width: 0%;
+      height: 100%;
+      background: #ffffff;
+      opacity: 1;
+      border-radius: 0.25rem;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      transition: width 0.3s;
+    }
+    #why-choose-1876 .cs-button-solid:hover:before {
+      width: 100%;
+    }
+    #why-choose-1876 .cs-button-solid:hover {
+        color: var(--primary);
+      }
+      #why-choose-1876 .cs-video-wrapper {
+        position: relative; /* Required for absolute positioning of child elements */
+        width: 100%;
+        height: auto; /* Ensure the container has appropriate height */
+        display: block;
+        z-index: 0;
+    }
+    
+    #why-choose-1876 .cs-video-wrapper .cs-background img {
+        position: absolute; /* Place it relative to the parent container */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0; /* Ensure it is below the main image */
+        margin-top: -50px;
+        filter: blur(50px); /* Adjust the blur value as needed */
+    }
+    
+    #why-choose-1876 .cs-video-wrapper .cs-picture img {
+        position: relative; /* Ensure it layers above the background */
+        z-index: 2;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        margin-top: -50px;
+    }    
+  }
+  /* Tablet - 768px */
+  @media only screen and (min-width: 48rem) {
+    #why-choose-1876 .cs-video-wrapper {
+      height: 90%;
+      max-height: 100%;
+      /* 420px - 740px */
+      min-height: clamp(26.25rem, 50vw, 46.25rem);
+    }
+    #why-choose-1876 .cs-container {
+      max-width: 80rem;
+      flex-direction: row-reverse;
+      justify-content: space-between;
+      align-items: stretch;
+    }
+    #why-choose-1876 .cs-content {
+      width: 52%;
+      max-width: 34.375rem;
+      /* sends it to the right in the 2nd position */
+      order: 2;
+      /* prevents flexbox from squishing it */
+      flex: none;
+    }
+    #why-choose-1876 .cs-ul {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    #why-choose-1876 .cs-picture {
+      height: 100%;
+      max-height: 100%;
+    }
+  }
+  /* Desktop - 1024px */
+  @media only screen and (min-width: 64rem) {
+    #why-choose-1876 {
+      padding-bottom: 0px;
+    }
+    #why-choose-1876 .cs-container {
+      align-items: stretch;
+    }
+    #why-choose-1876 .cs-video-wrapper {
+      height: auto;
+      margin-bottom: -50px;
+    }
+  }
+  /* Dark Mode */
+  @media only screen and (min-width: 0rem) {
+    body.dark-mode #why-choose-1876 .cs-title,
+    body.dark-mode #why-choose-1876 .cs-text,
+    body.dark-mode #why-choose-1876 .cs-li {
+      color: var(--bodyTextColorWhite);
+    }
+    body.dark-mode #why-choose-1876 .cs-text,
+    body.dark-mode #why-choose-1876 .cs-li {
+      opacity: 0.8;
+    }
+    body.dark-mode #why-choose-1876 .cs-light {
+      display: none;
+    }
+    body.dark-mode #why-choose-1876 .cs-button-solid {
+      background-color: var(--secondaryLight);
+    }
+    body.dark-mode #why-choose-1876 .cs-dark {
+      display: block;
+    }
+    body.dark-mode #why-choose-1876 .cs-video-wrapper .cs-background img {
+        filter: grayscale(1) brightness(1000%) blur(60px); /* Apply blur to soften edges */
+        opacity: 25%;
+    }
+    body.dark-mode #why-choose-1876 .cs-topper {
+      color: var(--primaryLight);
+    }
+  }
+                                  
+/*-- -------------------------- -->
+<---          Pricing           -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+  #pricing-1087 {
+      padding: var(--sectionPadding);
+      background-color: #f7f8f8;
+      position: relative;
+  }
+  #pricing-1087 .cs-container {
+      width: 100%;
+      max-width: 80em;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      /* 48px - 64px */
+      gap: clamp(3rem, 6vw, 4rem);
+      position: relative;
+  }
+  #pricing-1087 .cs-content {
+      /* set text align to left if content needs to be left aligned */
+      text-align: center;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      /* centers content horizontally, set to flex-start to left align */
+      align-items: center;
+      position: relative;
+      z-index: 10;
+  }
+
+  #pricing-1087 .cs-card-group {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      /* 16px - 20px */
+      gap: clamp(1rem, 1.8vw, 1.25rem);
+      position: relative;
+      z-index: 10;
+  }
+  #pricing-1087 .cs-item {
+      text-align: left;
+      list-style: none;
+      width: 100%;
+      max-width: 31.25rem;
+      margin: 0;
+      /* 20px - 40px top *
+          /* 16px - 32px left & right */
+      padding: clamp(1.25rem, 3vw, 2.5rem) clamp(1rem, 3vw, 2rem);
+      background-color: #fff;
+      /* prevents padding and border from affecting height and width */
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      position: relative;
+      border-radius: 8px;
+  }
+  #pricing-1087 .cs-coming-soon {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+  }
+  #pricing-1087 .cs-item.cs-popular {
+      background-color: #1a1a1a;
+  }
+  #pricing-1087 .cs-item.cs-popular:before {
+      content: "Popular";
+      text-transform: uppercase;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      line-height: 1.2em;
+      letter-spacing: 0.01em;
+      padding: 0.5rem 1.25rem;
+      background: var(--secondary);
+      color: #fff;
+      opacity: 1;
+      position: absolute;
+      display: block;
+      top: 0;
+      right: 0;
+      border-top-right-radius: 8px;
+  }
+  #pricing-1087 .cs-item.cs-popular .cs-package {
+      color: #888;
+  }
+  #pricing-1087 .cs-item.cs-popular .cs-price,
+  #pricing-1087 .cs-item.cs-popular .cs-item-p,
+  #pricing-1087 .cs-item.cs-popular .cs-li {
+      color: var(--bodyTextColorWhite);
+  }
+  #pricing-1087 .cs-item.cs-popular .cs-li.cs-disabled {
+      filter: grayscale(1) brightness(550%);
+  }
+  #pricing-1087 .cs-item.cs-popular .cs-icon {
+      /* if icon is not black, this turns it white */
+      filter: grayscale(1) brightness(1000%);
+  }
+  #pricing-1087 .cs-item.cs-popular .cs-button-solid {
+      transition: color 0.3s;
+  }
+  #pricing-1087 .cs-item.cs-popular .cs-button-solid:hover {
+      color: var(--primary);
+  }
+  #pricing-1087 .cs-item.cs-popular .cs-button-solid:before {
+      background-color: #fff;
+  }
+  #pricing-1087 .cs-package {
+      /* 13px - 16px */
+      font-size: clamp(0.8125rem, 1.4vw, 1rem);
+      line-height: 1.2em;
+      text-align: inherit;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin: 0 0 0.5rem 0;
+      color: #767676;
+      display: block;
+  }
+  #pricing-1087 .cs-price {
+      /* 31px - 49px */
+      font-size: var(--headerFontSize);
+      line-height: 1.2em;
+      text-align: inherit;
+      font-weight: 900;
+      margin: 0;
+      color: var(--headerColor);
+  }
+  #pricing-1087 .cs-item-p {
+      font-size: 1rem;
+      line-height: 1.5em;
+      text-align: inherit;
+      font-weight: 400;
+      /* 16px - 24px */
+      margin: 0 0 clamp(1rem, 2vw, 1.5rem);
+      color: var(--bodyTextColor);
+  }
+  #pricing-1087 .cs-ul {
+      /* 32px - 48px */
+      margin: 1.5rem 0 0;
+      padding: 1.5rem 0 0 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+      position: relative;
+  }
+  #pricing-1087 .cs-ul:before {
+      content: "";
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(
+          90deg,
+          rgba(232, 232, 232, 0.2) 0%,
+          #e8e8e8 53.78%,
+          rgba(232, 232, 232, 0.2) 100%
+      );
+      opacity: 1;
+      position: absolute;
+      display: block;
+      top: 0;
+      left: 0;
+  }
+  #pricing-1087 .cs-li {
+      /* 14px - 16px */
+      font-size: clamp(0.875rem, 1.5vw, 1rem);
+      list-style: none;
+      line-height: 1.2em;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      color: var(--bodyTextColor);
+      display: flex;
+      justify-content: space-between;
+      /* push everything to the top so if the li goes to two lines the icon stays at the top */
+      align-items: flex-start;
+      gap: 1rem;
+  }
+  #pricing-1087 .cs-li.cs-disabled {
+      opacity: 0.5;
+  }
+  #pricing-1087 .cs-li.cs-disabled .cs-icon {
+      filter: grayscale(1) brightness(300%);
+  }
+  #pricing-1087 .cs-icon {
+      width: 1.125rem;
+      height: auto;
+      display: block;
+  }
+  #pricing-1087 .cs-button-solid {
+      font-size: 1rem;
+      /* 46px - 56px */
+      line-height: clamp(2.875em, 5.5vw, 3.5em);
+      text-decoration: none;
+      font-weight: 700;
+      text-align: center;
+      margin: 0;
+      color: #fff;
+      min-width: 9.375rem;
+      padding: 0 1.5rem;
+      background-color: var(--primary);
+      border-radius: 8px;
+      display: inline-block;
+      position: relative;
+      z-index: 1;
+      /* prevents padding from adding to the width */
+      box-sizing: border-box;
+  }
+  #pricing-1087 .cs-button-solid:before {
+      content: "";
+      position: absolute;
+      height: 100%;
+      width: 0%;
+      background: #fff;
+      opacity: 1;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      border-radius: 8px;
+      transition: width 0.3s;
+  }
+  #pricing-1087 .cs-button-solid:hover:before {
+      width: 100%;
+  }
+  #pricing-1087 .cs-button-solid:hover {
+    color: var(--primary)
+}
+  #pricing-1087 .cs-price-button {
+      /* pushes up against the cs-ul so if there's loess li's in the list, the button always pushes itself to the bottom */
+      margin-top: auto;
+      width: 100%;
+      border-radius: 8px;
+  }
+  #pricing-1087 .cs-price-button:before {
+      border-radius: 8px;
+  }
+}
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+  #pricing-1087 .cs-card-group {
+      flex-direction: row;
+      justify-content: center;
+      align-items: stretch;
+  }
+  #pricing-1087 .cs-option2 {
+      top: auto;
+      bottom: 0;
+  }
+}
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+  body.dark-mode #pricing-1087 {
+      background-color: rgba(0, 0, 0, 0.2);
+  }
+  body.dark-mode #pricing-1087 .cs-title,
+  body.dark-mode #pricing-1087 .cs-text,
+  body.dark-mode #pricing-1087 .cs-item-p,
+  body.dark-mode #pricing-1087 .cs-package,
+  body.dark-mode #pricing-1087 .cs-li,
+  body.dark-mode #pricing-1087 .cs-price,
+  body.dark-mode #pricing-1087 .cs-topper,
+  body.dark-mode #pricing-1087 .cs-plan {
+      color: var(--bodyTextColorWhite);
+  }
+  body.dark-mode #pricing-1087 .cs-text {
+      opacity: 0.8;
+  }
+  body.dark-mode #pricing-1087 .cs-item.cs-popular:before {
+    background: #fff;
+    color: var(--primary);
+  }
+  body.dark-mode #pricing-1087 .cs-item {
+      background-color: rgba(0, 0, 0, 0.4);
+  }
+  body.dark-mode #pricing-1087 .cs-item.cs-popular {
+      background-color: #2c394b;
+  }
+  body.dark-mode #pricing-1087 .cs-item.cs-popular .cs-package {
+      color: #fff;
+  }
+  body.dark-mode #pricing-1087 .cs-icon {
+      /* makes icon white (if it wasnt black to start) */
+      filter: grayscale(1) brightness(1000%);
+  }
+  body.dark-mode #pricing-1087 .cs-price-button {
+      background-color: #fff;
+      color: var(--primary);
+      transition: color 0.3s;
+  }
+  body.dark-mode #pricing-1087 .cs-price-button:hover:before {
+    background-color: var(--secondaryLight);
+    color: #fff;
+  }
+  body.dark-mode #pricing-1087 .cs-popular .cs-price-button:hover {
+    color: #fff;
+  }
+  body.dark-mode #pricing-1087 .cs-price-button:hover {
+    color: #fff;
+  }
+}
+/*-- -------------------------- -->
+<---          Portfolio          -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+    #portfolio-1628 {
+      padding: var(--sectionPadding);
+      background-color: #f7f7f7;
+    }
+    #portfolio-1628 .cs-container {
+      width: 100%;
+      /* changes to 1280px at tablet */
+      max-width: 34.375em;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      /* 48px - 64px */
+      gap: clamp(3rem, 6vw, 4rem);
+    }
+    #portfolio-1628 .cs-content {
+      /* set text align to left if content needs to be left aligned */
+      text-align: left;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      /* centers content horizontally, set to flex-start to left align */
+      align-items: flex-start;
+    }
+    #portfolio-1628 .cs-title {
+      max-width: 20ch;
+    }
+    #portfolio-1628 .cs-text {
+      max-width: 40rem;
+      position: relative;
+      z-index: 1;
+    }
+    #portfolio-1628 .cs-text:after {
+      /* divider line */
+      content: "";
+      width: 100%;
+      height: 1px;
+      margin-top: 1.5rem;
+      background: var(--primary);
+      opacity: 1;
+      display: block;
+      position: relative;
+    }
+    #portfolio-1628 .cs-chevron {
+      --chevronColor: var(--primary);
+      width: 3rem;
+      height: auto;
+    }
+    #portfolio-1628 .cs-card-group {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      /* 16px - 20px */
+      column-gap: clamp(1rem, 2.5vw, 1.25rem);
+      /* 28px - 40px */
+      row-gap: clamp(1.75rem, 2.5vw, 2.5rem);
+    }
+    #portfolio-1628 .cs-item {
+      list-style: none;
+      width: 100%;
+      display: flex;
+      grid-column: span 12;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    #portfolio-1628 .cs-item:hover .cs-picture img {
+      opacity: .7;
+      transform: scale(1.1);
+    }
+    #portfolio-1628 .cs-link {
+      text-decoration: none;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    #portfolio-1628 .cs-picture {
+      width: 100%;
+      height: 15rem;
+      margin-bottom: 1.5rem;
+      background-color: #000;
+      overflow: hidden;
+      display: block;
+      position: relative;
+      border-radius: 8px;
+    }
+    #portfolio-1628 .cs-picture img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      transition: transform .6s, opacity .3s;
+    }
+    #portfolio-1628 .cs-h3 {
+      font-size: 1.25rem;
+      line-height: 1.2em;
+      font-weight: 700;
+      text-align: left;
+      margin: 0 0 0.75rem 0;
+      color: var(--headerColor);
+    }
+    #portfolio-1628 .cs-item-text {
+      font-size: 1rem;
+      line-height: 1.5em;
+      text-align: left;
+      margin: 0 0 1.5rem 0;
+      color: var(--bodyTextColor);
+    }
+    #portfolio-1628 .cs-fake-link {
+      font-size: 1rem;
+      line-height: 1.2em;
+      font-weight: 700;
+      margin: 0;
+      margin-top: auto;
+      color: var(--primary);
+      display: inline-flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    #portfolio-1628 .cs-fake-link:hover .cs-icon {
+      transform: translateX(0.5rem);
+    }
+    #portfolio-1628 .cs-icon {
+      width: 1.25rem;
+      height: auto;
+      display: block;
+      transition: transform .3s;
+    }
+  }
+  /* Tablet - 768px */
+  @media only screen and (min-width: 48rem) {
+    #portfolio-1628 .cs-container {
+      max-width: 80rem;
+    }
+    #portfolio-1628 .cs-content {
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+    }
+    #portfolio-1628 .cs-flex {
+      text-align: left;
+      width: 40vw;
+      max-width: 40rem;
+      flex: none;
+    }
+    #portfolio-1628 .cs-title {
+      margin: 0;
+    }
+    #portfolio-1628 .cs-text {
+      padding: 0.75rem 0 0.75rem 1.5rem;
+    }
+    #portfolio-1628 .cs-text:after {
+      width: 1px;
+      height: 100%;
+      margin: 0 1.5rem 0 0;
+      order: -1;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+    #portfolio-1628 .cs-item {
+      grid-column: span 6;
+    }
+    #portfolio-1628 .cs-picture {
+      /* 240px - 420px */
+      height: clamp(15rem, 33vw, 26.25rem);
+    }
+  }
+  /* Large Desktop - 1300px */
+  @media only screen and (min-width: 81.25rem) {
+    #portfolio-1628 .cs-item {
+      grid-column: span 3;
+    }
+  }
+  /* Dark Mode */
+  @media only screen and (min-width: 0rem) {
+    body.dark-mode #portfolio-1628 {
+      background-color: var(--primary);
+    }
+    body.dark-mode #portfolio-1628 .cs-title,
+    body.dark-mode #portfolio-1628 .cs-text,
+    body.dark-mode #portfolio-1628 .cs-h3,
+    body.dark-mode #portfolio-1628 .cs-item-text {
+      color: var(--bodyTextColorWhite);
+    }
+    body.dark-mode #portfolio-1628 .cs-text,
+    body.dark-mode #portfolio-1628 .cs-item-text {
+      opacity: .8;
+    }
+    body.dark-mode #portfolio-1628 .cs-fake-link {
+      color: var(--primaryLight);
+    }
+  }  
+/*-- -------------------------- -->
+<---          Reviews           -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+    #reviews-62 {
+        padding: var(--sectionPadding);
+    }
+    #reviews-62 .cs-container {
+        width: 100%;
+        max-width: 80rem;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* 48px - 64px */
+        gap: clamp(3rem, 6vw, 4rem);
+    }
+    #reviews-62 .cs-content {
+        /* set text align to left if content needs to be left aligned */
+        text-align: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        /* centers content horizontally, set to flex-start to left align */
+        align-items: center;
+    }
+
+    #reviews-62 .cs-card-group {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 1.25rem;
+    }
+    #reviews-62 .cs-item {
+        list-style: none;
+        width: 100%;
+        max-width: 25.8125rem;
+        margin: 0;
+        padding: 0;
+    }
+    #reviews-62 .cs-img {
+        width: 4.25rem;
+        height: 4.25rem;
+        margin: 0 auto 1rem;
+        border-radius: 50%;
+        display: block;
+    }
+    #reviews-62 .cs-name {
+        font-size: 1.25rem;
+        line-height: 1.2em;
+        text-align: center;
+        font-weight: 700;
+        margin: 0;
+        color: var(--headerColor);
+        display: block;
+    }
+    #reviews-62 .cs-desc {
+        font-size: 1rem;
+        line-height: 1.5em;
+        text-align: center;
+        margin: 0 0 1rem;
+        color: #7d799c;
+        display: block;
+    }
+    #reviews-62 .cs-item-text {
+        /* 14px - 16px */
+        font-size: clamp(0.875rem, 2vw, 1rem);
+        text-align: center;
+        line-height: 1.5em;
+        margin: auto;
+        color: var(--bodyTextColor);
+    }
+    #reviews-62 .cs-button-solid {
+        font-size: 1rem;
+        /* 46px - 56px */
+        line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+        text-decoration: none;
+        font-weight: 700;
+        text-align: center;
+        margin: 0;
+        color: #fff;
+        min-width: 9.375rem;
+        padding: 0 1.5rem;
+        background-color: var(--primary);
+        border-radius: 0.25rem;
+        display: inline-block;
+        position: relative;
+        z-index: 1;
+        /* prevents padding from adding to the width */
+        box-sizing: border-box;
+    }
+    #reviews-62 .cs-button-solid:before {
+        content: "";
+        position: absolute;
+        height: 100%;
+        width: 0%;
+        background: #000;
+        opacity: 1;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        border-radius: 0.25rem;
+        transition: width 0.3s;
+    }
+    #reviews-62 .cs-button-solid:hover:before {
+        width: 100%;
+    }
+}
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+    #reviews-62 .cs-card-group {
+        flex-direction: row;
+        justify-content: center;
+        align-items: stretch;
+        flex-wrap: wrap;
+        row-gap: 2.5rem;
+    }
+    #reviews-62 .cs-item {
+        /* we do this so it's stackable. You can add new any number of reviews you want and they will stack and center in the middle. We dont use grid because if you have an odd number of reviews, they don't stay centered.  They align with their grid lines. If you want 4 reviews in a row, lower the width under 23% to get the desired sizes fit 4 in a row and then stack when you add more*/
+        width: clamp(31.5%, 30vw, 32.3%);
+    }
+}
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+    body.dark-mode #reviews-62 .cs-topper {
+        color: var(--primaryLight);
+    }
+    body.dark-mode #reviews-62 .cs-title,
+    body.dark-mode #reviews-62 .cs-text,
+    body.dark-mode #reviews-62 .cs-name,
+    body.dark-mode #reviews-62 .cs-desc,
+    body.dark-mode #reviews-62 .cs-item-text {
+        color: var(--bodyTextColorWhite);
+    }
+    body.dark-mode #reviews-62 .cs-item-text,
+    body.dark-mode #reviews-62 .cs-text {
+        opacity: 0.8;
+    }
+    body.dark-mode #reviews-62 .cs-button-solid {
+        color: #fff;
+        background-color: var(--secondaryLight);
+    }
+    body.dark-mode #reviews-62 .cs-button-solid:hover:before {
+        color: var(--primary);
+        background-color: var(--primaryLight);
+    }
+}
+
+/*-- -------------------------- -->
+<---          Pop-Up           -->
+<--- -------------------------- -*/
+
+
+/* Popup Overlay */
+  .popup-hidden {
+    display: none;
+  }
+
+  .popup-inner {
+    position: relative;
+    z-index: 1;
+  }
+
+  .popup-content .cs-background {
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  #popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .popup-content {
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 0;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    overflow: hidden;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .popup-content .cs-background img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    filter: brightness(.1) blur(1px);
+    background-color: var(--primary);
+  }
+
+  /* Close Button */
+  .close-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #999;
+    z-index: 10;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+  }
+
+  .close-btn:hover {
+    color: #333;
+    background: rgba(0, 0, 0, 0.1);
+  }
+
+  /* Content Container */
+  .popup-inner {
+    padding: 60px 40px 50px;
+  }
+
+  /* Typography */
+  .popup-content h2 {
+    font-size: 2.5rem;
+    color: var(--primaryLight);
+    margin: 0 0 20px 0;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .popup-content p {
+    font-size: 1.1rem;
+    color: #fff;
+    line-height: 1.6;
+    margin: 0 0 35px 0;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Button Styling */
+  .cs-button-solid {
+    font-size: 1rem;
+    text-align: center;
+    line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+    width: 11.25rem;
+    text-decoration: none;
+    font-weight: 700;
+    overflow: hidden;
+    margin: 0;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 0;
+    background-color: var(--primary);
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+    transition: color 0.3s;
+    border: none;
+    cursor: pointer;
+  }
+
+  .cs-button-solid:before {
+    content: "";
+    position: absolute;
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: #ffffff;
+    opacity: 1;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: width 0.3s;
+  }
+
+  .cs-button-solid:hover {
+    color: var(--primary);
+  }
+
+  .cs-button-solid:hover:before {
+    width: 100%;
+  }
+
+  /* Mobile Responsive */
+  @media only screen and (max-width: 768px) {
+    .popup-content {
+        margin: 10px;
+        max-width: none;
+        width: calc(100% - 10px);
+      }
+
+      .popup-inner {
+        padding: 50px 30px 40px;
+      }
+
+      .popup-content h2 {
+        font-size: 2rem;
+      }
+
+      .popup-content p {
+        font-size: 1rem;
+      }
+
+      .close-btn {
+        top: 15px;
+        right: 20px;
+        font-size: 24px;
+      }
+    }
+
+    /* Desktop Responsive */
+      @media only screen and (min-width: 769px) {
+      .popup-content {
+        width: 600px;
+        max-width: 90vw;
+      }
+    }
+
+/* Add fade-in animation */
+#popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+#popup-overlay.popup-show {
+    opacity: 1;
+}
+
+.popup-hidden {
+    display: none;
+}
+
+.popup-content {
+    position: relative;
+    background: linear-gradient(135deg, rgba(47, 48, 97, 0.1) 0%, rgba(47, 48, 97, 0.05) 100%),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="dots" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="rgba(47,48,97,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23dots)"/></svg>');
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 0;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    overflow: hidden;
+    max-height: 90vh;
+    overflow-y: auto;
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+#popup-overlay.popup-show .popup-content {
+    transform: scale(1);
+}
